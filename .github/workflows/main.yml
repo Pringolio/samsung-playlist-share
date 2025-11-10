@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Samsung Playlist Share</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"/>
+</head>
+<body class="bg-light">
+<div class="container py-5">
+  <h1 class="mb-4">Samsung Playlist Share</h1>
+
+  <div class="card mb-4">
+    <div class="card-body">
+      <p class="mb-2">1. Export your playlist from Samsung Music (<code>.m3u</code> file).</p>
+      <p class="mb-0">2. Drop it here → we’ll give you CSV/JSON and Spotify / Apple / YouTube links.</p>
+    </div>
+  </div>
+
+  <div id="dropzone" class="border-dashed border-3 rounded p-4 text-center bg-white mb-4">
+    <p class="mb-0 text-muted">Drag & drop your .m3u file here</p>
+  </div>
+
+  <div id="output" class="d-none">
+    <h5>Parsed tracks</h5>
+    <table class="table table-sm align-middle">
+      <thead><tr><th>#</th><th>Title</th><th>Artist</th><th>Links</th></tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+
+    <button id="csv"  class="btn btn-outline-primary btn-sm">Download CSV</button>
+    <button id="json" class="btn btn-outline-primary btn-sm">Download JSON</button>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
